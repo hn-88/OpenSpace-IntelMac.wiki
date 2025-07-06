@@ -14,7 +14,8 @@ How to install Homebrew - https://brew.sh/
 
 The compile process may take half an hour or several hours, depending on how fast your computer and internet connection are. Many GB of packages would be downloaded during this process, so please be prepared with at least 20 GB of free disk space and a fast internet connection. 
 
-After installing Homebrew, download this script which will do the install - TODO
+After installing Homebrew, download this script which will do the install - [compileopenspace.sh](https://github.com/downloads/hn-88/OpenSpace-IntelMac/compileopenspace.sh)
+
 (Someone who knows how to create homebrew scripts can help us create a single unified homebrew install script which can do all the steps here automatically.)
 
 To run the script, open Terminal, cd to the folder where the script resides, and type `bash compileopenspace.sh` and then `Enter`

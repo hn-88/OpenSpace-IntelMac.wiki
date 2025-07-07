@@ -24,5 +24,17 @@ To run the script, open Terminal, cd to the folder where the script resides, and
 
 If you run the script within your Downloads folder, it will create an OpenSpace folder there, and continue to compile there. 
 
+## Running OpenSpace after compile
 
+After the compile completes successfully, you would have a `bin` folder inside your OpenSpace folder. The `.app` files would be inside a `Release` folder. Most probably you would need to move the `.app` files into the `bin` folder for the correct directory structure for OpenSpace. (Please let me know if this is not the case.) 
+
+To run OpenSpace, since the `.app` files are not "signed", you may need to follow some methods either disable Gatekeeper or whitelist the app. (Details to be mentioned here).
+
+You can run OpenSpace using a `Terminal` window to be able to see all error messages. For this, open `Terminal`, cd to the OpenSpace directory, and run the following command.
+```
+cd Downloads/OpenSpace  <-- replace this with your OpenSpace folder's path, or drag and drop the folder from Finder into Terminal.
+open bin/OpenSpace.app
+```
+
+Please let me know errors if any.
 

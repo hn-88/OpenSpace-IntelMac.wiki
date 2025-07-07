@@ -16,6 +16,8 @@ The compile process may take half an hour or several hours, depending on how fas
 
 After installing Homebrew, download this script (right-click and save as) which will do the install - [compileopenspace.sh](https://raw.githubusercontent.com/hn-88/OpenSpace-IntelMac/refs/heads/main/compileopenspace.sh)
 
+**Please note: This script does not work if XCode version is 15.2 or lower. Also, this is for Intel Mac only, not for Apple Silicon Macs.**
+
 (Someone who knows how to create homebrew scripts can help us create a single unified homebrew install script which can do all the steps here automatically.)
 
 To run the script, open Terminal, cd to the folder where the script resides, and type `bash compileopenspace.sh` and then `Enter`
